@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "SafeClick",
+    "slug": "safeclick",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "safeclick",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F2F6FF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "it.scuola.safeclick"
+    },
+    "android": {
+      "package": "it.scuola.safeclick",
+      "adaptiveIcon": {
+        "backgroundColor": "#F2F6FF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#F2F6FF",
+      "barStyle": "dark-content"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png",
+      "themeColor": "#1D5BF0",
+      "backgroundColor": "#F2F6FF"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

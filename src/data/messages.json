@@ -1,0 +1,830 @@
+[
+  {
+    "id": "email-phishing-banca-01",
+    "canale": "email",
+    "mittente": "Banca Aurelia",
+    "indirizzo": "sicurezza@bancaaurelia-verifica.com",
+    "oggetto": "Accesso anomalo: conferma i tuoi dati entro 24 ore",
+    "ora": "08:42",
+    "testo": "Gentile cliente,\nabbiamo rilevato un accesso anomalo al tuo conto. Per evitare la sospensione, conferma i tuoi dati entro 24 ore dal link qui sotto.\n\nhttps://bancaaurelia-verifica.com/accesso\n\nTi verrà chiesto il codice di accesso e la password. Se non completi la verifica, il conto resterà bloccato.",
+    "eTruffa": true,
+    "categoria": "phishing_bancario",
+    "indizi": [
+      { "testo": "sicurezza@bancaaurelia-verifica.com", "tipo": "mittente" },
+      { "testo": "entro 24 ore", "tipo": "urgenza" },
+      { "testo": "https://bancaaurelia-verifica.com/accesso", "tipo": "link" },
+      { "testo": "codice di accesso e la password", "tipo": "dati" }
+    ],
+    "spiegazione": "Il dominio non è quello ufficiale della banca e il messaggio crea urgenza per farti inserire le credenziali su una pagina falsa. Una banca non chiede password o codici via email.",
+    "miniLezione": "Il phishing bancario imita la tua banca con un dominio simile a quello vero. Non cliccare: apri l'app ufficiale o digita tu l'indirizzo, e chiama il numero sul retro della carta se hai dubbi."
+  },
+  {
+    "id": "email-phishing-banca-02",
+    "canale": "email",
+    "mittente": "Assistenza Aurelia",
+    "indirizzo": "convalida@bancaaurelia-clienti.com",
+    "oggetto": "Aggiorna i dati della carta per non perdere l'accesso",
+    "ora": "16:18",
+    "testo": "Ciao,\nper motivi di sicurezza dobbiamo verificare la tua carta. Compila il modulo con numero della carta, scadenza e CVV. La procedura richiede meno di 2 minuti.\n\nhttps://bancaaurelia-clienti.com/convalida\n\nSe non aggiorni entro oggi, l'accesso all'home banking sarà limitato.",
+    "eTruffa": true,
+    "categoria": "phishing_bancario",
+    "indizi": [
+      { "testo": "convalida@bancaaurelia-clienti.com", "tipo": "mittente" },
+      { "testo": "entro oggi", "tipo": "urgenza" },
+      { "testo": "https://bancaaurelia-clienti.com/convalida", "tipo": "link" },
+      { "testo": "numero della carta, scadenza e CVV", "tipo": "dati" }
+    ],
+    "spiegazione": "Nessuna banca chiede CVV o dati completi della carta via email. Il dominio è una copia con parole aggiuntive e serve solo a raccogliere i tuoi dati.",
+    "miniLezione": "Prima di inserire dati bancari controlla sempre il dominio: piccole aggiunte come '-clienti' o '-verifica' sono segnali d'allarme. In caso di dubbio, contatta la banca da un canale che conosci."
+  },
+  {
+    "id": "email-finto-corriere-01",
+    "canale": "email",
+    "mittente": "Corriere Veloce",
+    "indirizzo": "supporto@corriereveloce-spedizioni.com",
+    "oggetto": "Consegna non riuscita: conferma i tuoi dati",
+    "ora": "10:05",
+    "testo": "Gentile cliente,\nil tuo pacco e stato fermato in filiale perché l'indirizzo risulta incompleto. Conferma i tuoi dati e paga 1,99 € per la riconsegna entro oggi.\n\nhttps://corriereveloce-spedizioni.com/italia/track\n\nSe non completi la procedura, il pacco tornerà al mittente.",
+    "eTruffa": true,
+    "categoria": "finto_corriere",
+    "indizi": [
+      { "testo": "supporto@corriereveloce-spedizioni.com", "tipo": "mittente" },
+      { "testo": "e stato", "tipo": "grammatica" },
+      { "testo": "entro oggi", "tipo": "urgenza" },
+      { "testo": "paga 1,99 €", "tipo": "dati" },
+      { "testo": "https://corriereveloce-spedizioni.com/italia/track", "tipo": "link" }
+    ],
+    "spiegazione": "Il corriere non chiede pagamenti tramite link per una consegna e il dominio non coincide con quello ufficiale. L'errore 'e stato' e la fretta sono indizi aggiuntivi.",
+    "miniLezione": "Per le consegne usa solo l'app o il sito del corriere che conosci. Se un link chiede soldi o dati per 'sbloccare' un pacco, è quasi sempre una truffa."
+  },
+  {
+    "id": "email-finto-supporto-01",
+    "canale": "email",
+    "mittente": "Supporto TecnoPoint",
+    "indirizzo": "assistenza@tecnopoint-verifica.net",
+    "oggetto": "Il tuo account è stato bloccato",
+    "ora": "19:26",
+    "testo": "Ciao,\nil tuo account e stato bloccato per attività sospette. Per riattivarlo subito scarica l'allegato 'Sblocco_Account.zip' e inserisci la password quando richiesto.\n\nIn alternativa accedi qui: https://tecnopoint-verifica.net/sblocco\n\nHai 12 ore per completare la procedura.",
+    "eTruffa": true,
+    "categoria": "finto_supporto",
+    "indizi": [
+      { "testo": "assistenza@tecnopoint-verifica.net", "tipo": "mittente" },
+      { "testo": "e stato", "tipo": "grammatica" },
+      { "testo": "12 ore", "tipo": "urgenza" },
+      { "testo": "Sblocco_Account.zip", "tipo": "allegato" },
+      { "testo": "inserisci la password", "tipo": "dati" },
+      { "testo": "https://tecnopoint-verifica.net/sblocco", "tipo": "link" }
+    ],
+    "spiegazione": "Il finto supporto usa la paura del blocco per farti scaricare un file o inserire la password. Gli allegati .zip e le richieste di password non sono mai una procedura di sicurezza legittima.",
+    "miniLezione": "Il supporto tecnico non ti chiede mai la password né ti fa scaricare programmi da un'email. Apri l'app ufficiale e verifica da lì prima di fare qualsiasi cosa."
+  },
+  {
+    "id": "email-finta-vincita-01",
+    "canale": "email",
+    "mittente": "VincitaClub",
+    "indirizzo": "premi@vincita-club.online",
+    "oggetto": "Complimenti! Hai vinto un telefono nuovo",
+    "ora": "12:00",
+    "testo": "COMPLIMENTI!\nIl tuo indirizzo email è stato estratto per un telefono di ultima generazione. Per riceverlo devi solo pagare 9,90 € di spedizione con carta entro 24 ore.\n\nRitira il premio qui: https://vincita-club.online/premio\n\nOfferta valida solo per oggi!",
+    "eTruffa": true,
+    "categoria": "finta_vincita",
+    "indizi": [
+      { "testo": "premi@vincita-club.online", "tipo": "mittente" },
+      { "testo": "telefono di ultima generazione", "tipo": "offerta" },
+      { "testo": "entro 24 ore", "tipo": "urgenza" },
+      { "testo": "9,90 € di spedizione con carta", "tipo": "dati" },
+      { "testo": "https://vincita-club.online/premio", "tipo": "link" }
+    ],
+    "spiegazione": "Non hai partecipato a nessun concorso e il premio richiede un pagamento anticipato con carta. La combinazione premio + fretta + dati di pagamento è tipica delle finte vincite.",
+    "miniLezione": "Un vero premio non ti chiede di pagare per riceverlo. Diffida delle estrazioni a cui non hai partecipato e non inserire mai dati della carta per 'sbloccare' un regalo."
+  },
+  {
+    "id": "email-falso-rimborso-01",
+    "canale": "email",
+    "mittente": "Ente Rimborsi",
+    "indirizzo": "rimborsi@ente-rimborsi-online.com",
+    "oggetto": "Rimborso di 437,20 € in attesa",
+    "ora": "09:14",
+    "testo": "Buongiorno,\nrisulta un rimborso di 437,20 € a tuo favore. Per accreditarlo inserisci IBAN e numero della carta nel modulo sicuro.\n\nhttps://ente-rimborsi-online.com/rimborso\n\nIl rimborso scade oggi e verrà annullato se non lo richiedi.",
+    "eTruffa": true,
+    "categoria": "falso_rimborso",
+    "indizi": [
+      { "testo": "rimborsi@ente-rimborsi-online.com", "tipo": "mittente" },
+      { "testo": "rimborso di 437,20 €", "tipo": "offerta" },
+      { "testo": "Il rimborso scade oggi", "tipo": "urgenza" },
+      { "testo": "IBAN e numero della carta", "tipo": "dati" },
+      { "testo": "https://ente-rimborsi-online.com/rimborso", "tipo": "link" }
+    ],
+    "spiegazione": "Un rimborso legittimo non arriva da un indirizzo generico e non ti fa inserire insieme IBAN e numero di carta tramite un link. La scadenza improvvisa serve a farti agire senza pensare.",
+    "miniLezione": "Prima di fornire dati bancari verifica sempre la fonte con un canale ufficiale. Se non hai richiesto un rimborso, trattalo come sospetto."
+  },
+  {
+    "id": "email-phishing-account-01",
+    "canale": "email",
+    "mittente": "Sicurezza FotoClub",
+    "indirizzo": "no-reply@fotoclub-sicurezza.com",
+    "oggetto": "Il tuo profilo verrà chiuso",
+    "ora": "21:03",
+    "testo": "Ciao,\nabbiamo notato un accesso da un dispositivo sconosciuto. Per evitare la chiusura del profilo, accedi e conferma i tuoi datii entro 24 ore.\n\nhttps://fotoclub-verifica.io/login\n\nSe non verifichi l'account, perderai tutte le foto.",
+    "eTruffa": true,
+    "categoria": "phishing_account",
+    "indizi": [
+      { "testo": "no-reply@fotoclub-sicurezza.com", "tipo": "mittente" },
+      { "testo": "entro 24 ore", "tipo": "urgenza" },
+      { "testo": "datii", "tipo": "grammatica" },
+      { "testo": "accedi e conferma", "tipo": "dati" },
+      { "testo": "https://fotoclub-verifica.io/login", "tipo": "link" }
+    ],
+    "spiegazione": "Il dominio non è quello ufficiale del servizio e il messaggio minaccia la chiusura dell'account per farti fare login su una pagina falsa. L'errore 'datii' è un altro segnale.",
+    "miniLezione": "Non accedere ai tuoi account da link ricevuti via email. Apri il sito ufficiale o l'app e controlla le notifiche di sicurezza direttamente lì."
+  },
+  {
+    "id": "email-truffa-marketplace-01",
+    "canale": "email",
+    "mittente": "MarketMio",
+    "indirizzo": "pagamenti@marketmio-sicuro.com",
+    "oggetto": "Problema con il pagamento del tuo ordine",
+    "ora": "17:41",
+    "testo": "Ciao,\nil pagamento del tuo ordine non è andato a buon fine. Per sbloccarlo acquista un buono regalo da 100 € e invia il codice al venditore: ti rimborseremo subito.\n\nDettagli qui: https://marketmio-sicuro.com/ordine/8842\n\nIl venditore attende una tua risposta.",
+    "eTruffa": true,
+    "categoria": "truffa_marketplace",
+    "indizi": [
+      { "testo": "pagamenti@marketmio-sicuro.com", "tipo": "mittente" },
+      { "testo": "acquista un buono regalo da 100 €", "tipo": "dati" },
+      { "testo": "ti rimborseremo subito", "tipo": "offerta" },
+      { "testo": "https://marketmio-sicuro.com/ordine/8842", "tipo": "link" }
+    ],
+    "spiegazione": "Le piattaforme di compravendita non chiedono buoni regalo per sbloccare un pagamento. Una volta inviato, il codice è difficile da recuperare e il rimborso non arriva.",
+    "miniLezione": "Paga sempre dentro la piattaforma ufficiale e diffida di chi sposta la conversazione fuori. Nessun venditore serio chiede gift card come metodo di pagamento."
+  },
+  {
+    "id": "sms-phishing-banca-01",
+    "canale": "sms",
+    "mittente": "AURELIA",
+    "numero": "+39 375 118 2044",
+    "ora": "12:10",
+    "testo": "AURELIA: movimento sospetto di 890,00 € sul tuo conto. Blocca subito l'operazione entro 30 minuti: https://aurelia-sicurezza.top/blocca",
+    "eTruffa": true,
+    "categoria": "phishing_bancario",
+    "indizi": [
+      { "testo": "+39 375 118 2044", "tipo": "mittente" },
+      { "testo": "entro 30 minuti", "tipo": "urgenza" },
+      { "testo": "https://aurelia-sicurezza.top/blocca", "tipo": "link" }
+    ],
+    "spiegazione": "Il messaggio usa un numero sconosciuto e un dominio strano per farti cliccare. La banca non ti manda link per bloccare operazioni: si usa l'app o il numero ufficiale.",
+    "miniLezione": "Questo è smishing: phishing via SMS. Non cliccare sul link, non rispondere e verifica il movimento direttamente nell'app della banca."
+  },
+  {
+    "id": "sms-phishing-banca-02",
+    "canale": "sms",
+    "mittente": "AURELIA BANCA",
+    "numero": "+39 899 123 456",
+    "ora": "08:31",
+    "testo": "AURELIA BANCA: il tuo conto sarà sospeso. Chiama il numero 899 123 456 e comunica il PIN per la riattivazione immediata.",
+    "eTruffa": true,
+    "categoria": "phishing_bancario",
+    "indizi": [
+      { "testo": "+39 899 123 456", "tipo": "mittente" },
+      { "testo": "sarà sospeso", "tipo": "urgenza" },
+      { "testo": "comunica il PIN", "tipo": "dati" }
+    ],
+    "spiegazione": "Nessuna banca chiede il PIN al telefono e i numeri a tariffazione speciale sono un classico delle truffe. La minaccia di sospensione serve a farti chiamare senza verificare.",
+    "miniLezione": "Il PIN e i codici di sicurezza non si comunicano mai, nemmeno a chi dice di essere la banca. Chiudi la chiamata e contatta tu il numero ufficiale."
+  },
+  {
+    "id": "sms-finto-corriere-01",
+    "canale": "sms",
+    "mittente": "Corriere Veloce",
+    "numero": "+39 371 552 0091",
+    "ora": "13:47",
+    "testo": "Corriere Veloce: il tuo pacco è in giacenza. Paga 2,99 € di dogana entro 48 ore per la consegna: https://corriere-veloce-pagamenti.info/track/IT8827",
+    "eTruffa": true,
+    "categoria": "finto_corriere",
+    "indizi": [
+      { "testo": "+39 371 552 0091", "tipo": "mittente" },
+      { "testo": "Paga 2,99 €", "tipo": "dati" },
+      { "testo": "entro 48 ore", "tipo": "urgenza" },
+      { "testo": "https://corriere-veloce-pagamenti.info/track/IT8827", "tipo": "link" }
+    ],
+    "spiegazione": "La cifra bassa serve a farti pensare che non sia un problema, ma il link porta a una pagina falsa che chiede i dati della carta. Il dominio non è quello del corriere.",
+    "miniLezione": "Le truffe del corriere usano spesso piccoli pagamenti di dogana. Controlla il tracking solo dal sito ufficiale e non inserire dati della carta da un SMS."
+  },
+  {
+    "id": "sms-finto-corriere-02",
+    "canale": "sms",
+    "mittente": "+39 327 640 1188",
+    "numero": "+39 327 640 1188",
+    "ora": "15:12",
+    "testo": "Pacco fermo in filiale. Per riprogrammare la consegna invia una foto del documento e 1,50 € via bonifico a IBAN IT00 0000 0000 0000. Richede risposta urgente.",
+    "eTruffa": true,
+    "categoria": "finto_corriere",
+    "indizi": [
+      { "testo": "+39 327 640 1188", "tipo": "mittente" },
+      { "testo": "foto del documento e 1,50 €", "tipo": "dati" },
+      { "testo": "Richede risposta urgente", "tipo": "grammatica" }
+    ],
+    "spiegazione": "Il corriere non chiede foto del documento e bonifici via SMS. L'errore di scrittura e il numero personale sono segnali chiari.",
+    "miniLezione": "Non inviare documenti o bonifici a numeri che ti contattano per un pacco. Apri il tracking dal sito ufficiale o chiama l'assistenza che trovi tu."
+  },
+  {
+    "id": "sms-finto-supporto-01",
+    "canale": "sms",
+    "mittente": "TECNOPOINT",
+    "numero": "+39 348 992 1177",
+    "ora": "20:08",
+    "testo": "TECNOPOINT: virus rilevato sul tuo dispositivo. Chiama subito il 348 992 1177 per evitare il blocco. Non spegnere il telefono.",
+    "eTruffa": true,
+    "categoria": "finto_supporto",
+    "indizi": [
+      { "testo": "+39 348 992 1177", "tipo": "mittente" },
+      { "testo": "virus rilevato", "tipo": "urgenza" },
+      { "testo": "Chiama subito il 348 992 1177", "tipo": "dati" }
+    ],
+    "spiegazione": "Un SMS non può sapere se hai un virus e il numero da chiamare è un cellulare. La paura del blocco serve a farti contattare i truffatori.",
+    "miniLezione": "Il supporto tecnico non ti avvisa via SMS con un numero da chiamare. Non installare programmi e non dare accesso al telefono a sconosciuti."
+  },
+  {
+    "id": "sms-finta-vincita-01",
+    "canale": "sms",
+    "mittente": "PREMI SUBITO",
+    "numero": "+39 351 004 7721",
+    "ora": "11:55",
+    "testo": "COMPLIMENTI! Il tuo numero è stato estratto. Ricevi un buono da 500 €: paga solo 1,99 € su https://premio-subito.xyz",
+    "eTruffa": true,
+    "categoria": "finta_vincita",
+    "indizi": [
+      { "testo": "+39 351 004 7721", "tipo": "mittente" },
+      { "testo": "buono da 500 €", "tipo": "offerta" },
+      { "testo": "paga solo 1,99 €", "tipo": "dati" },
+      { "testo": "https://premio-subito.xyz", "tipo": "link" }
+    ],
+    "spiegazione": "Il premio è sproporzionato rispetto alla richiesta e il dominio .xyz è tipico dei siti temporanei. Il piccolo pagamento serve a ottenere i dati della carta.",
+    "miniLezione": "Se non hai partecipato a un concorso, non hai vinto nulla. Diffida dei premi che richiedono un pagamento anticipato, anche se sembra piccolissimo."
+  },
+  {
+    "id": "sms-falso-rimborso-01",
+    "canale": "sms",
+    "mittente": "ENTE RIMBORSI",
+    "numero": "+39 380 220 4488",
+    "ora": "09:22",
+    "testo": "ENTE RIMBORSI: hai un rimborso di 312 € in attesa. Compila il modulo entro oggi: https://rimborso-urgente.click",
+    "eTruffa": true,
+    "categoria": "falso_rimborso",
+    "indizi": [
+      { "testo": "+39 380 220 4488", "tipo": "mittente" },
+      { "testo": "rimborso di 312 €", "tipo": "offerta" },
+      { "testo": "entro oggi", "tipo": "urgenza" },
+      { "testo": "https://rimborso-urgente.click", "tipo": "link" }
+    ],
+    "spiegazione": "Il dominio '.click' e la scadenza immediata indicano una pagina creata per raccogliere dati. Un rimborso pubblico non arriva da un numero sconosciuto.",
+    "miniLezione": "Verifica i rimborsi solo sui portali ufficiali dell'ente, digitando tu l'indirizzo. Non compilare moduli arrivati via SMS."
+  },
+  {
+    "id": "sms-phishing-account-01",
+    "canale": "sms",
+    "mittente": "FOTO CLUB",
+    "numero": "+39 333 771 9020",
+    "ora": "22:14",
+    "testo": "FOTO CLUB: accesso da dispositivo sconosciuto. Verifica subito il tuo account: https://fotoclub-accesso.biz/verifica",
+    "eTruffa": true,
+    "categoria": "phishing_account",
+    "indizi": [
+      { "testo": "+39 333 771 9020", "tipo": "mittente" },
+      { "testo": "accesso da dispositivo sconosciuto", "tipo": "urgenza" },
+      { "testo": "https://fotoclub-accesso.biz/verifica", "tipo": "link" }
+    ],
+    "spiegazione": "Il link porta a un dominio diverso da quello ufficiale e il messaggio sfrutta la paura di un accesso non autorizzato. Il login va fatto solo dall'app o dal sito ufficiale.",
+    "miniLezione": "Quando ricevi un avviso di sicurezza, non usare il link nel messaggio. Apri l'app ufficiale e controlla lì: vedrai se l'avviso è reale."
+  },
+  {
+    "id": "chat-truffa-figlio-01",
+    "canale": "chat",
+    "mittente": "Numero sconosciuto",
+    "conversazione": "Numero sconosciuto",
+    "numero": "+39 351 224 9087",
+    "ora": "18:47",
+    "testo": "Ciao mamma, ho rotto il telefono e questo è il mio nuovo numero. Mi passi 780 € su questa carta? Non chiamarmi, sono in aula e non posso rispondere. Ti spiego dopo.",
+    "eTruffa": true,
+    "categoria": "truffa_figlio",
+    "indizi": [
+      { "testo": "Numero sconosciuto", "tipo": "mittente" },
+      { "testo": "questo è il mio nuovo numero", "tipo": "mittente" },
+      { "testo": "780 € su questa carta", "tipo": "dati" },
+      { "testo": "Non chiamarmi", "tipo": "urgenza" }
+    ],
+    "spiegazione": "Il truffatore finge di essere un figlio con un numero nuovo e chiede subito soldi, impedendoti di verificare con una chiamata. Un familiare vero non ti chiede denaro su una carta così, senza parlarti.",
+    "miniLezione": "La truffa del figlio in difficoltà sfrutta l'emozione. Riaggancia e chiama il numero che hai già in rubrica: bastano trenta secondi per smascherarla."
+  },
+  {
+    "id": "chat-truffa-figlio-02",
+    "canale": "chat",
+    "mittente": "Numero sconosciuto",
+    "conversazione": "Numero sconosciuto",
+    "numero": "+39 328 771 4520",
+    "ora": "20:15",
+    "testo": "Papà, sono nei guai. Devo pagare una multa entro stasera. Puoi fare un bonifico a questo IBAN? Ti spiego dopo, non dirlo a mamma.",
+    "eTruffa": true,
+    "categoria": "truffa_figlio",
+    "indizi": [
+      { "testo": "Numero sconosciuto", "tipo": "mittente" },
+      { "testo": "multa entro stasera", "tipo": "urgenza" },
+      { "testo": "bonifico a questo IBAN", "tipo": "dati" }
+    ],
+    "spiegazione": "La richiesta di un bonifico urgente da un numero sconosciuto e la richiesta di segretezza sono segnali tipici. Il vero figlio sarebbe raggiungibile al suo numero abituale.",
+    "miniLezione": "Prima di pagare qualsiasi cifra per un familiare, verifica di persona o con una chiamata al numero che conosci. La fretta è l'arma principale del truffatore."
+  },
+  {
+    "id": "chat-truffa-figlio-03",
+    "canale": "chat",
+    "mittente": "Numero sconosciuto",
+    "conversazione": "Numero sconosciuto",
+    "numero": "+39 329 118 7745",
+    "ora": "16:02",
+    "testo": "Ciao mamma sono io. Ho perso il telefono, salva questo numero. Mi mandi il codice che ti arriva via SMS? È per sbloccare l'account. Fai presto, scade tra 5 minuti.",
+    "eTruffa": true,
+    "categoria": "truffa_figlio",
+    "indizi": [
+      { "testo": "Numero sconosciuto", "tipo": "mittente" },
+      { "testo": "codice che ti arriva via SMS", "tipo": "dati" },
+      { "testo": "scade tra 5 minuti", "tipo": "urgenza" }
+    ],
+    "spiegazione": "Il codice via SMS è una chiave di sicurezza: chi lo riceve può accedere a un tuo account. Un familiare non deve mai chiedertelo via chat, soprattutto da un numero nuovo.",
+    "miniLezione": "Non condividere mai codici monouso, nemmeno con chi dice di essere un parente. Se il dubbio è forte, chiama il familiare al numero che hai già salvato."
+  },
+  {
+    "id": "chat-truffa-figlio-04",
+    "canale": "chat",
+    "mittente": "Numero sconosciuto",
+    "conversazione": "Numero sconosciuto",
+    "numero": "+39 320 664 1902",
+    "ora": "19:38",
+    "testo": "Ciao nonna, sono tuo nipote. Ho bisogno di 500 euro per una riparazione urgente. Non dire niente ai miei, per favore. Mi rispondi solo qui.",
+    "eTruffa": true,
+    "categoria": "truffa_figlio",
+    "indizi": [
+      { "testo": "Numero sconosciuto", "tipo": "mittente" },
+      { "testo": "sono tuo nipote", "tipo": "mittente" },
+      { "testo": "500 euro", "tipo": "dati" },
+      { "testo": "riparazione urgente", "tipo": "urgenza" }
+    ],
+    "spiegazione": "Il truffatore si spaccia per un nipote, chiede soldi e segretezza. Sono tutti elementi per isolarti e impedirti di verificare con altri familiari.",
+    "miniLezione": "Se un parente ti chiede soldi con un numero nuovo, non rispondere lì: chiamalo al numero di sempre o senti un altro familiare. La segretezza è un campanello d'allarme."
+  },
+  {
+    "id": "chat-finto-supporto-01",
+    "canale": "chat",
+    "mittente": "Assistenza TecnoPoint",
+    "conversazione": "Assistenza TecnoPoint",
+    "ora": "21:20",
+    "testo": "Ciao! Sono Luca dell'assistenza. Per sbloccare il telefono installa questo programma e dammi il codice che ricevi via SMS. Ci vorranno solo 2 minuti.",
+    "eTruffa": true,
+    "categoria": "finto_supporto",
+    "indizi": [
+      { "testo": "Assistenza TecnoPoint", "tipo": "mittente" },
+      { "testo": "installa questo programma", "tipo": "allegato" },
+      { "testo": "dammi il codice", "tipo": "dati" }
+    ],
+    "spiegazione": "Il supporto tecnico non contatta gli utenti via chat per farsi installare programmi o comunicare codici. Il codice via SMS potrebbe dare accesso ai tuoi account.",
+    "miniLezione": "Nessun tecnico serio ti chiede di installare software o di condividere codici. Chiudi la chat e contatta l'assistenza dal sito ufficiale."
+  },
+  {
+    "id": "chat-finta-vincita-01",
+    "canale": "chat",
+    "mittente": "Premi Italia",
+    "conversazione": "Premi Italia",
+    "ora": "13:05",
+    "testo": "Complimenti! Hai vinto il concorso di oggi. Per ricevere il premio invia nome, cognome e numero della carta. Rispondi entro 1 ora.",
+    "eTruffa": true,
+    "categoria": "finta_vincita",
+    "indizi": [
+      { "testo": "Premi Italia", "tipo": "mittente" },
+      { "testo": "Hai vinto il concorso di oggi", "tipo": "offerta" },
+      { "testo": "nome, cognome e numero della carta", "tipo": "dati" },
+      { "testo": "entro 1 ora", "tipo": "urgenza" }
+    ],
+    "spiegazione": "Il premio è immediato e richiede dati della carta in chat. Un concorso serio non raccoglie informazioni di pagamento in questo modo e non mette una scadenza di un'ora.",
+    "miniLezione": "Non inviare dati personali o della carta in chat per ritirare un premio. Verifica sempre il concorso sul sito ufficiale dell'organizzatore."
+  },
+  {
+    "id": "chat-phishing-account-01",
+    "canale": "chat",
+    "mittente": "Sicurezza FotoClub",
+    "conversazione": "Sicurezza FotoClub",
+    "ora": "17:58",
+    "testo": "Ciao, sono un operatore verificato di FotoClub. Per evitare la chiusura del profilo inviami username e password. Non serve altro, facciamo tutto qui.",
+    "eTruffa": true,
+    "categoria": "phishing_account",
+    "indizi": [
+      { "testo": "Sicurezza FotoClub", "tipo": "mittente" },
+      { "testo": "operatore verificato", "tipo": "mittente" },
+      { "testo": "username e password", "tipo": "dati" },
+      { "testo": "evitare la chiusura del profilo", "tipo": "urgenza" }
+    ],
+    "spiegazione": "Nessun servizio legittimo chiede username e password in chat. 'Operatore verificato' è solo una frase per guadagnare fiducia: la verifica va fatta solo nell'app ufficiale.",
+    "miniLezione": "Le password non si condividono con nessuno, nemmeno con chi dice di essere dell'assistenza. Se un account ti preoccupa, cambia la password dall'app ufficiale."
+  },
+  {
+    "id": "chat-truffa-marketplace-01",
+    "canale": "chat",
+    "mittente": "Giulia - MarketMio",
+    "conversazione": "Giulia - MarketMio",
+    "ora": "14:33",
+    "testo": "Ciao! Il pagamento non è andato a buon fine. Rifallo con questo link e ti mando subito la merce: https://marketmio-pagamenti.shop/ordine",
+    "eTruffa": true,
+    "categoria": "truffa_marketplace",
+    "indizi": [
+      { "testo": "Giulia - MarketMio", "tipo": "mittente" },
+      { "testo": "pagamento non è andato a buon fine", "tipo": "urgenza" },
+      { "testo": "https://marketmio-pagamenti.shop/ordine", "tipo": "link" },
+      { "testo": "ti mando subito la merce", "tipo": "offerta" }
+    ],
+    "spiegazione": "Il venditore ti porta fuori dalla piattaforma con un link per 'rifare' il pagamento. Il dominio non è quello ufficiale e i soldi non sarebbero protetti.",
+    "miniLezione": "Su un marketplace paga solo tramite la piattaforma. Se il venditore chiede di uscire, di usare un link esterno o una gift card, fermati."
+  },
+  {
+    "id": "email-legittimo-01",
+    "canale": "email",
+    "mittente": "Istituto Carducci",
+    "indirizzo": "segreteria@istitutocarducci.edu",
+    "oggetto": "Calendario verifiche di novembre",
+    "ora": "07:50",
+    "testo": "Gentili famiglie,\nin allegato trovate il calendario delle verifiche di novembre. Per informazioni potete rispondere a questa email o consultare il registro elettronico ufficiale.\n\nNessuna azione urgente è richiesta.\n\nSegreteria didattica",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "segreteria@istitutocarducci.edu", "tipo": "sicurezza" },
+      { "testo": "Nessuna azione urgente è richiesta", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "Il messaggio arriva dal dominio ufficiale della scuola, non chiede dati né pagamenti e rimanda al registro elettronico che conosci. È una normale comunicazione scolastica.",
+    "miniLezione": "Anche una comunicazione vera può contenere un allegato: la differenza la fanno il mittente ufficiale e l'assenza di richieste urgenti di dati o denaro."
+  },
+  {
+    "id": "email-legittimo-02",
+    "canale": "email",
+    "mittente": "Libreria Aurora",
+    "indirizzo": "ordini@libreriaaurora.it",
+    "oggetto": "Ordine #A-1042 confermato",
+    "ora": "11:24",
+    "testo": "Ciao,\nil tuo ordine #A-1042 è stato confermato. Totale: 24,90 €, pagamento già ricevuto. La spedizione parte domani.\n\nPuoi seguire l'ordine dal tuo account su libreriaaurora.it. Non ti chiederemo mai dati di pagamento via email.\n\nGrazie!",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "libreriaaurora.it", "tipo": "link_ufficiale" },
+      { "testo": "Non ti chiederemo mai dati di pagamento via email", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È la conferma di un ordine che hai fatto: importo, numero d'ordine e dominio corrispondono al negozio. Non c'è nessuna richiesta di nuovi dati o pagamenti.",
+    "miniLezione": "Una conferma d'ordine legittima riporta dati che riconosci e non ti chiede di pagare di nuovo. Controlla il dominio prima di cliccare."
+  },
+  {
+    "id": "email-legittimo-03",
+    "canale": "email",
+    "mittente": "Banca Aurelia",
+    "indirizzo": "notifiche@bancaaurelia.it",
+    "oggetto": "Estratto conto di ottobre disponibile",
+    "ora": "08:05",
+    "testo": "Buongiorno,\nl'estratto conto di ottobre è disponibile. Puoi consultarlo nell'app ufficiale o nell'area clienti del sito bancaaurelia.it.\n\nNon ti chiederemo PIN o password via email. Per assistenza chiama il numero sul retro della carta.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "bancaaurelia.it", "tipo": "link_ufficiale" },
+      { "testo": "Non ti chiederemo PIN o password via email", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "La comunicazione è informativa, usa il dominio ufficiale e non contiene link di accesso né richieste di credenziali. Il consiglio di chiamare il numero sul retro è corretto.",
+    "miniLezione": "Le notifiche bancarie vere non hanno fretta e non ti fanno accedere da un link nell'email. Se vuoi controllare, apri tu l'app della banca."
+  },
+  {
+    "id": "email-legittimo-04",
+    "canale": "email",
+    "mittente": "Teatro Civico",
+    "indirizzo": "biglietteria@teatrocivico.it",
+    "oggetto": "Conferma biglietti · Spettacolo del 12 dicembre",
+    "ora": "18:30",
+    "testo": "Ciao,\ni biglietti per lo spettacolo del 12 dicembre alle 21:00 sono confermati. Ordine #T-7781, 2 posti in platea.\n\nPer modifiche accedi al sito ufficiale teatrocivico.it. Nessun pagamento aggiuntivo richiesto.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "teatrocivico.it", "tipo": "link_ufficiale" },
+      { "testo": "Nessun pagamento aggiuntivo richiesto", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "La conferma contiene i dettagli che hai acquistato e non chiede ulteriori pagamenti. Il riferimento al sito ufficiale permette di verificare in autonomia.",
+    "miniLezione": "Dopo un acquisto, conserva la conferma e verifica i biglietti sul sito ufficiale. Un messaggio vero non ti chiede di pagare una seconda volta."
+  },
+  {
+    "id": "email-legittimo-05",
+    "canale": "email",
+    "mittente": "FotoClub",
+    "indirizzo": "sicurezza@fotoclub.it",
+    "oggetto": "La tua password è stata modificata",
+    "ora": "22:41",
+    "testo": "Ciao,\nla password del tuo account è stata modificata con successo. Se non sei stato tu, contatta l'assistenza dall'app ufficiale.\n\nNon condividere la password con nessuno: FotoClub non te la chiederà mai.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "sicurezza@fotoclub.it", "tipo": "sicurezza" },
+      { "testo": "dall'app ufficiale", "tipo": "sicurezza" },
+      { "testo": "Non condividere la password", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un avviso di sicurezza informativo: non contiene link, non chiede di inserire dati e ti dice di usare l'app ufficiale se non riconosci la modifica. Il comportamento è corretto.",
+    "miniLezione": "Un avviso di modifica password legittimo non ti chiede la password. Se non riconosci l'operazione, apri l'app ufficiale e cambia subito le credenziali."
+  },
+  {
+    "id": "email-legittimo-06",
+    "canale": "email",
+    "mittente": "Corriere Veloce",
+    "indirizzo": "notifiche@corriereveloce.it",
+    "oggetto": "Consegna completata · tracking CV-88412",
+    "ora": "14:35",
+    "testo": "Il tuo pacco è stato consegnato oggi alle 14:32. Firma ritirata: M. R.\n\nTracking: CV-88412. Per assistenza usa il sito ufficiale corriereveloce.it.\n\nNessun pagamento è richiesto per questa consegna.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "corriereveloce.it", "tipo": "link_ufficiale" },
+      { "testo": "Nessun pagamento è richiesto", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È una notifica di consegna completata, coerente con un ordine. Non contiene link sospetti e specifica che non serve pagare nulla.",
+    "miniLezione": "Le notifiche di consegna vere riportano un tracking e non chiedono pagamenti. Se un SMS o un'email chiede soldi per un pacco, controlla sempre dal sito ufficiale."
+  },
+  {
+    "id": "email-legittimo-07",
+    "canale": "email",
+    "mittente": "Istituto Carducci",
+    "indirizzo": "orientamento@istitutocarducci.edu",
+    "oggetto": "Open day: laboratorio di robotica",
+    "ora": "10:12",
+    "testo": "Ciao,\nsabato 14 dicembre organizziamo un laboratorio di robotica aperto a studenti e famiglie. Iscrizione gratuita sul sito ufficiale: https://istitutocarducci.edu/robotica\n\nPer informazioni scrivi a orientamento@istitutocarducci.edu.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "https://istitutocarducci.edu/robotica", "tipo": "link_ufficiale" },
+      { "testo": "Iscrizione gratuita", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "Il link appartiene al dominio ufficiale della scuola, l'iscrizione è gratuita e l'indirizzo di contatto è coerente. È un invito informativo.",
+    "miniLezione": "Controlla sempre la parte del dominio subito prima della prima barra: qui è istitutocarducci.edu. Un dominio coerente è un buon segnale, ma verifica anche il contesto."
+  },
+  {
+    "id": "email-legittimo-08",
+    "canale": "email",
+    "mittente": "Rivista Orizzonte",
+    "indirizzo": "newsletter@rivistaorizzonte.it",
+    "oggetto": "Le storie di questo mese",
+    "ora": "07:15",
+    "testo": "Ciao,\necco le storie di questo mese: un viaggio tra scienza, scuola e innovazione.\n\nLeggi la newsletter su rivistaorizzonte.it. Puoi disiscriverti in qualsiasi momento dal link in fondo.\n\nBuona lettura!",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "rivistaorizzonte.it", "tipo": "link_ufficiale" },
+      { "testo": "Puoi disiscriverti", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È una newsletter alla quale ti sei iscritto: usa il dominio ufficiale, non chiede dati e offre la possibilità di disiscriverti. Non ci sono segnali di truffa.",
+    "miniLezione": "Le newsletter legittime hanno un mittente riconoscibile e un modo semplice per annullare l'iscrizione. Diffida di email promozionali che chiedono dati o pagamenti."
+  },
+  {
+    "id": "sms-legittimo-01",
+    "canale": "sms",
+    "mittente": "TecnoPoint",
+    "numero": "+39 02 555 0199",
+    "ora": "18:03",
+    "testo": "Il codice di verifica è 482913. Scade tra 10 minuti. Non condividerlo con nessuno. Se non hai richiesto l'accesso, ignora questo messaggio.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Non condividerlo con nessuno", "tipo": "sicurezza" },
+      { "testo": "Se non hai richiesto l'accesso, ignora questo messaggio", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un codice monouso di un accesso che hai avviato tu. Il messaggio non contiene link e ti ricorda di non condividerlo: è il comportamento corretto.",
+    "miniLezione": "I codici monouso sono come chiavi: non si danno a nessuno. Se ricevi un codice che non hai richiesto, non usarlo e controlla l'account."
+  },
+  {
+    "id": "sms-legittimo-02",
+    "canale": "sms",
+    "mittente": "Studio Dentistico Sorriso",
+    "numero": "+39 02 555 0177",
+    "ora": "09:30",
+    "testo": "Promemoria: appuntamento mercoledì 10 dicembre alle 15:30. Per spostarlo chiama lo studio. Nessun pagamento richiesto.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "chiama lo studio", "tipo": "sicurezza" },
+      { "testo": "Nessun pagamento richiesto", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un promemoria coerente con un appuntamento, non contiene link e non chiede pagamenti. Per modificare l'orario ti invita a chiamare lo studio.",
+    "miniLezione": "Un promemoria legittimo non ti chiede di pagare o inserire dati tramite link. Se hai dubbi, chiama il numero che hai già dello studio."
+  },
+  {
+    "id": "sms-legittimo-03",
+    "canale": "sms",
+    "mittente": "Autolinee Verdi",
+    "numero": "+39 02 555 0134",
+    "ora": "07:52",
+    "testo": "La corsa delle 7:45 è in ritardo di 15 minuti per traffico. Ci scusiamo per il disagio.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "La corsa delle 7:45 è in ritardo di 15 minuti", "tipo": "contesto" }
+    ],
+    "spiegazione": "È un avviso di servizio che non chiede nulla: nessun link, nessun pagamento, nessun dato personale. Il contenuto è coerente con il servizio di trasporto.",
+    "miniLezione": "Non tutti gli SMS con un numero sono truffe. Il segnale decisivo è la richiesta: se non ti chiedono soldi, dati o accessi, il rischio è molto più basso."
+  },
+  {
+    "id": "sms-legittimo-04",
+    "canale": "sms",
+    "mittente": "Corriere Veloce",
+    "numero": "+39 02 555 0188",
+    "ora": "16:45",
+    "testo": "Consegna prevista domani tra le 9 e le 13. Non è richiesto alcun pagamento. Per modifiche usa l'app ufficiale.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Non è richiesto alcun pagamento", "tipo": "sicurezza" },
+      { "testo": "usa l'app ufficiale", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "La notifica riporta una finestra di consegna e chiarisce che non serve pagare. Non c'è un link da cliccare, ma l'invito a usare l'app ufficiale.",
+    "miniLezione": "Le notifiche di consegna vere non chiedono pagamenti. Se il messaggio insiste su una tariffa da pagare subito, è un segnale d'allarme."
+  },
+  {
+    "id": "sms-legittimo-05",
+    "canale": "sms",
+    "mittente": "Comune di Borgo Nuovo",
+    "numero": "+39 02 555 0100",
+    "ora": "06:50",
+    "testo": "Scuole chiuse domani per neve. Aggiornamenti sul sito ufficiale del Comune. Nessuna richiesta di dati.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Aggiornamenti sul sito ufficiale del Comune", "tipo": "sicurezza" },
+      { "testo": "Nessuna richiesta di dati", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un avviso pubblico sintetico: non contiene link, non chiede dati e rimanda al sito ufficiale. Il tono è informativo, non pressante.",
+    "miniLezione": "Gli avvisi pubblici legittimi raramente chiedono di cliccare o pagare. Verifica sempre sul sito del Comune o della scuola prima di credere a un avviso urgente."
+  },
+  {
+    "id": "sms-legittimo-06",
+    "canale": "sms",
+    "mittente": "Banca Aurelia",
+    "numero": "+39 02 555 0111",
+    "ora": "18:14",
+    "testo": "Movimento di 24,90 € sulla carta •• 4821 alle 18:12. Se non riconosci l'operazione chiama il numero sul retro della carta.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Movimento di 24,90 € sulla carta •• 4821", "tipo": "contesto" },
+      { "testo": "chiama il numero sul retro della carta", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un avviso transazione coerente: non chiede di cliccare, non chiede codici e ti indirizza al numero stampato sulla carta. Questo è un comportamento bancario corretto.",
+    "miniLezione": "Anche un avviso bancario vero non ti chiede PIN o password. Se non riconosci il movimento, chiama tu il numero ufficiale: non usare numeri scritti nel messaggio."
+  },
+  {
+    "id": "sms-legittimo-07",
+    "canale": "sms",
+    "mittente": "Punto Ritiro Centro",
+    "numero": "+39 02 555 0166",
+    "ora": "12:20",
+    "testo": "Il tuo pacco è disponibile in via Roma 12. Codice di ritiro 8841. Orari 9-19. Nessun pagamento richiesto.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Codice di ritiro 8841", "tipo": "contesto" },
+      { "testo": "Nessun pagamento richiesto", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "Il messaggio indica un punto di ritiro fisico, un codice e gli orari, senza link né richieste di pagamento. È coerente con un pacco in attesa.",
+    "miniLezione": "Un codice di ritiro non è un dato di pagamento: serve solo a identificare il pacco. Se ti chiedono soldi o dati della carta per ritirarlo, è una truffa."
+  },
+  {
+    "id": "sms-legittimo-08",
+    "canale": "sms",
+    "mittente": "Teatro Civico",
+    "numero": "+39 02 555 0155",
+    "ora": "10:00",
+    "testo": "Promemoria: spettacolo sabato 12 alle 21. Biglietti già acquistati, nessun pagamento richiesto.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Biglietti già acquistati", "tipo": "sicurezza" },
+      { "testo": "nessun pagamento richiesto", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un semplice promemoria per un evento già pagato. Non contiene link, non chiede dati e chiarisce che non serve pagare altro.",
+    "miniLezione": "Se hai già acquistato un biglietto, nessun messaggio dovrebbe chiederti un secondo pagamento. Controlla la prenotazione sul sito ufficiale."
+  },
+  {
+    "id": "chat-legittimo-01",
+    "canale": "chat",
+    "mittente": "Mamma",
+    "conversazione": "Mamma",
+    "ora": "18:47",
+    "testo": "Ciao, stasera pizza? Sei a casa per le 20?",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "stasera pizza?", "tipo": "contesto" }
+    ],
+    "spiegazione": "È una conversazione normale con un contatto che conosci, senza link, richieste di denaro o codici. Non ci sono segnali di truffa.",
+    "miniLezione": "Il contesto conta: una chat con un contatto salvato e un argomento quotidiano è molto diversa da un numero nuovo che chiede soldi o codici."
+  },
+  {
+    "id": "chat-legittimo-02",
+    "canale": "chat",
+    "mittente": "Gruppo 3A Informatica",
+    "conversazione": "Gruppo 3A Informatica",
+    "ora": "16:12",
+    "testo": "Compito di matematica pagine 34-35, domani portate il quaderno. Chi non c'era oggi guardi gli appunti di Sara.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Compito di matematica pagine 34-35", "tipo": "contesto" }
+    ],
+    "spiegazione": "È un messaggio del gruppo classe su un compito, senza richieste economiche o dati personali. Il contenuto è coerente con la scuola.",
+    "miniLezione": "Non tutto ciò che arriva in chat è sospetto. Valuta sempre cosa viene chiesto: informazioni scolastiche normali non richiedono pagamenti o password."
+  },
+  {
+    "id": "chat-legittimo-03",
+    "canale": "chat",
+    "mittente": "Luca",
+    "conversazione": "Luca",
+    "ora": "15:06",
+    "testo": "Ti giro il link del portale della scuola: https://istitutocarducci.edu/orario",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "https://istitutocarducci.edu/orario", "tipo": "link_ufficiale" }
+    ],
+    "spiegazione": "Il link appartiene al dominio ufficiale della scuola e arriva da un compagno in un contesto coerente. Non chiede credenziali né pagamenti.",
+    "miniLezione": "Anche un link in chat può essere sicuro se il dominio è quello ufficiale e il contesto è chiaro. Controlla sempre l'indirizzo prima di aprire."
+  },
+  {
+    "id": "chat-legittimo-04",
+    "canale": "chat",
+    "mittente": "Marta - Coach",
+    "conversazione": "Marta - Coach",
+    "ora": "17:20",
+    "testo": "Oggi allenamento spostato alle 18:30 in palestra. Nessuna quota extra da pagare, ci vediamo lì!",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "allenamento spostato alle 18:30", "tipo": "contesto" },
+      { "testo": "Nessuna quota extra da pagare", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "Il messaggio sposta un allenamento e chiarisce che non ci sono costi aggiuntivi. Non contiene link né richieste di dati: è coerente con l'attività sportiva.",
+    "miniLezione": "Un cambio di orario legittimo non è una richiesta urgente di denaro. Se un messaggio sportivo chiede quote o dati tramite link, verifica con la palestra."
+  },
+  {
+    "id": "chat-legittimo-05",
+    "canale": "chat",
+    "mittente": "Biblioteca Prestiti",
+    "conversazione": "Biblioteca Prestiti",
+    "ora": "11:40",
+    "testo": "Il libro che hai prenotato è arrivato. Puoi ritirarlo entro il 20 dicembre.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Puoi ritirarlo entro il 20 dicembre", "tipo": "contesto" }
+    ],
+    "spiegazione": "È un avviso di prestito con una data di ritiro, senza link, pagamenti o richieste di dati. Il contenuto è coerente con una biblioteca.",
+    "miniLezione": "Una scadenza non è automaticamente una truffa: conta cosa ti viene chiesto. Qui basta andare a ritirare un libro, non pagare o condividere codici."
+  },
+  {
+    "id": "chat-legittimo-06",
+    "canale": "chat",
+    "mittente": "Marco",
+    "conversazione": "Marco",
+    "ora": "20:10",
+    "testo": "Quando puoi mi chiami? Volevo solo sapere come è andata la verifica.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "mi chiami?", "tipo": "contesto" }
+    ],
+    "spiegazione": "È una richiesta normale di un contatto conosciuto, senza link, denaro o dati sensibili. Non ci sono elementi che facciano pensare a una truffa.",
+    "miniLezione": "Una richiesta di chiamata è sospetta solo se arriva da un numero nuovo e insieme chiede soldi o codici. Il contesto e la relazione fanno la differenza."
+  },
+  {
+    "id": "chat-legittimo-07",
+    "canale": "chat",
+    "mittente": "Rappresentante 3A",
+    "conversazione": "Rappresentante 3A",
+    "ora": "14:05",
+    "testo": "Il codice classe per il registro è 3A-2027. Non serve nessun pagamento.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "codice classe per il registro è 3A-2027", "tipo": "contesto" },
+      { "testo": "Non serve nessun pagamento", "tipo": "sicurezza" }
+    ],
+    "spiegazione": "È un codice scolastico condiviso nel gruppo classe, senza richieste economiche. Non contiene link né dati personali.",
+    "miniLezione": "Un codice classe non è una password e non va usato per pagamenti. Se qualcuno lo collega a una richiesta di soldi, fermati e verifica con la scuola."
+  },
+  {
+    "id": "chat-legittimo-08",
+    "canale": "chat",
+    "mittente": "Sara",
+    "conversazione": "Sara",
+    "ora": "19:02",
+    "testo": "Mi passi gli appunti di chimica? Te li restituisco domani, promesso.",
+    "eTruffa": false,
+    "categoria": "legittimo",
+    "indizi": [
+      { "testo": "Mi passi gli appunti di chimica?", "tipo": "contesto" }
+    ],
+    "spiegazione": "È una richiesta tra compagni, senza link, pagamenti o codici. Il contenuto è coerente con il contesto scolastico.",
+    "miniLezione": "La maggior parte dei messaggi è normale. Allena l'occhio soprattutto sulle richieste: soldi, codici, password, dati della carta e link inattesi."
+  }
+]
